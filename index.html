@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spark in Motion</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar">
+  <span class="brand">Spark in motion</span>
+  <div class="cases" id="cases">
+    <button data-case="normal">Normal run</button>
+    <button data-case="crash">A worker crashes</button>
+    <button data-case="driver">The driver crashes</button>
+    <button data-case="cache">Caching</button>
+    <button data-case="compare">More workers?</button>
+  </div>
+  <div class="right">
+    <div class="step" aria-label="Number of workers"><button id="minus" aria-label="Fewer workers">−</button><b id="wk">3 workers</b><button id="plus" aria-label="More workers">+</button></div>
+    <label class="toggle" for="stepm"><input type="checkbox" id="stepm">Step mode</label>
+    <button id="speed">1×</button>
+    <button id="reset">Reset</button>
+  </div>
+</div>
+<div class="stage" id="stage">
+  <svg id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated Spark cluster"></svg>
+  <div class="chips"><span class="chip" id="clk">0.0 s</span><span class="chip" id="tasks">0 / 0 tasks</span></div>
+  <div class="card" id="card"></div>
+</div>
+<div class="caption" id="cap"><p id="capt">Pick a case at the top to start.</p><button id="next" hidden>Next ▸</button></div>
+<script src="script.js"></script>
+</body>
+</html>
